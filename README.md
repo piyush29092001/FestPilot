@@ -4,6 +4,7 @@
 [![React](https://img.shields.io/badge/React-18.3-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Gemini](https://img.shields.io/badge/Google%20Gemini-3.5%20Flash--Lite-4285F4?style=flat&logo=google&logoColor=white)](https://ai.google.dev/)
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Live%20Production-black?style=flat&logo=vercel)](https://festpilot-snowy.vercel.app)
 [![Tests](https://img.shields.io/badge/Automated%20Tests-41%2F41%20Passed-emerald)](c:/FestPilot/scratch/)
 
 > **Campus Recruitment Assignment – Associate Product Manager (Growth)**  
@@ -11,7 +12,10 @@
 > **Challenge:** Challenge A – Attendee Growth  
 > **Festival:** CampusFest 2025 (2-Day College Cultural & Tech Festival)  
 > **Location:** Bengaluru, Karnataka, India  
-> **Core Objective:** Maximize unique external college attendees through disciplined unit economics, attribution modeling, predictive budget reallocation, and an AI-to-execution workflow.
+> **Core Objective:** Maximize unique external college attendees through disciplined unit economics, attribution modeling, predictive budget reallocation, and an AI-to-execution workflow.  
+> 
+> **Live Production URL:** [https://festpilot-snowy.vercel.app](https://festpilot-snowy.vercel.app)  
+> **GitHub Repository:** [https://github.com/piyush29092001/FestPilot](https://github.com/piyush29092001/FestPilot) (Private)
 
 ---
 
