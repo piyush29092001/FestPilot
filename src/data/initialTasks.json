@@ -1,0 +1,86 @@
+[
+  {
+    "id": "TASK-101",
+    "title": "Reallocate INR 35,000 from Paid Social to College Partnerships",
+    "campaignId": "C04",
+    "campaignName": "College Partnerships",
+    "owner": "Meera Iyer",
+    "priority": "High",
+    "status": "In Progress",
+    "deadline": "2025-03-25",
+    "description": "Paid Social has a high CAC of INR 273.53 with only a 50% show-up rate, while College Partnerships converts at 85.6% with INR 80.52 CAC. Reallocate budget to sponsor inter-college hackathons and clubs.",
+    "impact": "+200 high-intent attendees at INR 80 CAC"
+  },
+  {
+    "id": "TASK-102",
+    "title": "Deploy QR Fast-Track scanners at Main Gate for 18:00 Peak",
+    "campaignId": "WALK_IN",
+    "campaignName": "On-Site Walk-ins",
+    "owner": "Dev Malhotra",
+    "priority": "High",
+    "status": "In Progress",
+    "deadline": "2025-04-10",
+    "description": "Historical check-in telemetry shows Day 1 18:00 peaked at 400 check-ins/hr, causing scanner delays and 50 denied attempts. Implement two dedicated offline backup scanners.",
+    "impact": "Eliminate gate bottleneck and prevent entry attrition"
+  },
+  {
+    "id": "TASK-103",
+    "title": "Implement WhatsApp reminder bot for Creator Partner registrations",
+    "campaignId": "C03",
+    "campaignName": "Creator Partners",
+    "owner": "Nisha Rao",
+    "priority": "High",
+    "status": "Pending",
+    "deadline": "2025-04-05",
+    "description": "Creator Partners acquired 350 registrations at INR 168.57, but 50% dropped out before check-in (only 175 attended). Set up automated WhatsApp drip with fest schedule and star artist lineup.",
+    "impact": "Target +50 attendees by lifting show-up rate to 65%"
+  },
+  {
+    "id": "TASK-104",
+    "title": "Scale Student Referral incentives to unlock viral loop",
+    "campaignId": "C05",
+    "campaignName": "Student Referrals",
+    "owner": "Dev Malhotra",
+    "priority": "Medium",
+    "status": "Completed",
+    "deadline": "2025-03-20",
+    "description": "Student Referrals achieved the lowest CAC in the fest at INR 69.09 with a 78.6% show-up rate. Introduce VIP concert access for students referring 5+ friends.",
+    "impact": "Generated 275 attendees with only INR 19,000 spend"
+  },
+  {
+    "id": "TASK-105",
+    "title": "Launch Bengaluru Tech & Design Discord / WhatsApp Outreach",
+    "campaignId": "C07",
+    "campaignName": "Community Groups",
+    "owner": "Nisha Rao",
+    "priority": "Medium",
+    "status": "In Progress",
+    "deadline": "2025-03-28",
+    "description": "Partner with active Bengaluru student communities (GDG, FOSS clubs, Design collectives in Koramangala and Indiranagar) to drive 100 incremental registrations.",
+    "impact": "+60 verified external attendees at sub-INR 100 CAC"
+  },
+  {
+    "id": "TASK-106",
+    "title": "Optimize Paid Social creatives and retarget high-intent drop-offs",
+    "campaignId": "C02",
+    "campaignName": "Paid Social",
+    "owner": "Arjun Verma",
+    "priority": "Medium",
+    "status": "Pending",
+    "deadline": "2025-04-01",
+    "description": "Landing page session to registration start is low. Test localized Kannada/English reels showcasing headline fest performers with instant calendar-add links.",
+    "impact": "Improve CTR from 3.42% to 4.5% and cut CPC by 20%"
+  },
+  {
+    "id": "TASK-107",
+    "title": "Resolve 4 duplicate registration histories and scanner sync errors",
+    "campaignId": "C01",
+    "campaignName": "Campus Ambassadors",
+    "owner": "Meera Iyer",
+    "priority": "Low",
+    "status": "Completed",
+    "deadline": "2025-04-14",
+    "description": "Audit check-in database logs: deduplicate 20 duplicate event IDs and investigate 30 pending unverified entries from scanner station 3.",
+    "impact": "100% data audit compliance for post-event sponsor reporting"
+  }
+]
