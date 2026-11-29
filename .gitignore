@@ -12,6 +12,8 @@ node_modules
 dist
 dist-ssr
 *.local
+.vite
+
 
 # Environment variables (NEVER COMMIT SENSITIVE KEYS)
 .env
