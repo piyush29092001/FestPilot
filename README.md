@@ -312,8 +312,8 @@ RESULTS: 0 Console Errors Detected across all 10 views
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/your-username/festpilot.git
-cd festpilot
+git clone https://github.com/piyush29092001/FestPilot.git
+cd FestPilot
 
 # 2. Install dependencies
 npm install
@@ -327,3 +327,14 @@ npm run dev
 
 # Open http://localhost:3000 in your browser
 ```
+
+---
+
+## 11. Live Production Deployment Verification
+
+| Checkpoint | Target / Endpoint | Live Status | Verified Response |
+| :--- | :--- | :---: | :--- |
+| **Production Web UI** | `https://festpilot-snowy.vercel.app` | **`200 OK`** | React 18 / Vite SPA bundle loaded and operational |
+| **Serverless AI Copilot** | `https://festpilot-snowy.vercel.app/api/copilot` | **`200 OK`** | Verified live response with `gemini-3.5-flash-lite` |
+| **Private GitHub Repo** | `https://github.com/piyush29092001/FestPilot` | **Synchronized** | Clean history, zero API secrets committed |
+| **Vercel Account Tier** | Hobby Plan (`piyushnayakmin22-6109s-projects`) | **Active** | No Vercel Pro upgrade required |
